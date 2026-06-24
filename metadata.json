@@ -1,0 +1,6 @@
+{
+  "name": "Slider.io",
+  "description": "Ein moderner, hochgradig polierter Snake-Klon namens Slider.io. Mit hexagonalem Hintergrund, flüssigen Animationen, Offline-Bot-Modus und Echtzeit-Multiplayer. Optimiert für Mobile und Desktop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
